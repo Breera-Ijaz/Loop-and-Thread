@@ -1,0 +1,8 @@
+Loop & Thread - website ka current source code
+
+Yeh TanStack Start, React aur TypeScript ka project hai.
+Local development: Bun install karein, phir project folder mein bun install aur bun run dev chalayein.
+Login, orders aur data Lovable Cloud se connected hain. Yeh ZIP live database, user accounts ya private secrets ka backup nahi hai.
+Images ke CDN references source mein hain; image files ZIP mein bundled nahi hain.
+Private .env aur Git history jaan boojh kar shamil nahi ki gayi. Local setup ke liye environment configuration alag se chahiye hogi.
+Six categories, Pakistan checkout aur expanded admin dashboard ka pending kaam is export mein completed nahi hai.

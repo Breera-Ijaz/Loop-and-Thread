@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797789522740,
+      "tag": "0000_create_marketplace",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797789620727,
+      "tag": "0001_product_photo_read_policy",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797947938455,
+      "tag": "0002_admin_controls_pkr_addresses",
+      "breakpoints": true
+    }
+  ]
+}
