@@ -1,29 +1,73 @@
-# Welcome to your Lovable project
+# Loop & Thread | Online Crochet Marketplace
 
-This project was built with [Lovable](https://lovable.dev).
+## Project Overview
 
-## Build with Lovable
+Loop & Thread is a modern online marketplace designed for handmade crochet products. The platform provides a simple, attractive, and user-friendly shopping experience.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Project Objectives
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- Provide an online platform for crochet products.
+- Simplify online shopping.
+- Create a responsive and professional website.
+- Support efficient product and order management.
 
-## Development
+## Key Features
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- Responsive website design
+- Product catalog and categories
+- Product details
+- Shopping cart
+- User account management
+- Admin dashboard
+- Product and order management
+
+## Technologies Used
+
+- React
+- TypeScript
+- TanStack Start
+- Tailwind CSS
+- Node.js
+- npm
+
+## Installation and Setup
+
+Clone the repository:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone https://github.com/Breera-Ijaz/Loop-and-Thread.git
+```
+
+Open the project folder:
+
+```sh
+cd Loop-and-Thread
+```
+
+Install dependencies:
+
+```sh
+npm install
+```
+
+Run the project:
+
+```sh
 npm run dev
 ```
 
-## Built with
+Additional environment configuration may be required.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Project Purpose
+
+This website is a university semester project focused on
+web development, e-commerce functionality, responsive
+design, and user experience.
+
+## Development Tools
+
+Lovable was used for AI-assisted development.
+
+---
+
+**Loop & Thread – Where Creativity Meets Craftsmanship**
